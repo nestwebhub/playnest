@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reaction Time Test — How Fast Are You? | PlayNest</title>
+<meta name="description" content="Test your reaction time free online: wait for green, click as fast as you can, and track your best and average times across attempts.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlayNest">
+<meta property="og:title" content="Reaction Time Test — How Fast Are You? | PlayNest">
+<meta property="og:description" content="Test your reaction time free online: wait for green, click as fast as you can, and track your best and average times across attempts.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Reaction Time Test — How Fast Are You? | PlayNest">
+<meta name="twitter:description" content="Test your reaction time free online: wait for green, click as fast as you can, and track your best and average times across attempts.">
+<meta name="pinterest-rich-pin" content="true">
+<meta property="pinterest:description" content="Test your reaction time free online: wait for green, click as fast as you can, and track your best and average times across attempts.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav"><a class="logo" href="index.html" aria-label="PlayNest home">▶ Play<span>Nest</span><span class="dot">.</span></a><form class="nav-search" action="index.html" method="get" role="search"><input type="search" name="q" placeholder="Search games…" aria-label="Search games"></form><nav class="links" aria-label="Game categories"><a href="index.html">All Games</a><a href="index.html?cat=arcade">Arcade</a><a href="index.html?cat=puzzle">Puzzle</a><a href="index.html?cat=racing">Racing</a><a href="index.html?cat=shooting">Shooting</a><a href="index.html?cat=clicker">Clicker</a><a href="index.html?cat=brain">Brain</a></nav></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Games</a> <span aria-hidden="true">›</span> <a href="index.html?cat=arcade">Arcade</a> <span aria-hidden="true">›</span> <span aria-current="page">Reaction Time Test</span></nav>
+<section class="game-head">
+<span class="tag">Arcade</span>
+<h1>⚡ Reaction Time Test</h1>
+<p>How fast are your reflexes? The box will turn green after a random delay — click the instant it does. Most people land around 250 ms; under 200 ms is seriously quick.</p>
+</section>
+<section class="panel" aria-label="Reaction Time Test game">
+<div class="hud">
+<div class="stat"><span class="label">Last</span><span class="value" id="last">—</span></div>
+<div class="stat"><span class="label">Best</span><span class="value" id="best">—</span></div>
+<div class="stat"><span class="label">Average</span><span class="value" id="average">—</span></div>
+<div class="stat"><span class="label">Attempts</span><span class="value" id="count">0</span></div>
+</div>
+<div class="reaction-box" id="box" role="button" tabindex="0" aria-label="Reaction test area">
+<div><span id="boxTitle">Click to start</span><small id="boxSub">Wait for green, then click as fast as you can.</small></div>
+</div>
+<ul class="attempts" id="attempts"></ul>
+<p class="message" id="msg"></p>
+<div class="controls"><button class="btn secondary" id="resetBtn">↻ Reset stats</button></div>
+</section>
+<section class="howto">
+<h2>How to play</h2>
+<ul><li>Click the box to start, then <strong>wait</strong> — it turns red while you wait.</li><li>The moment it turns <strong>green</strong>, click or tap as fast as you can (Space / Enter works too).</li><li>Clicking too early cancels the attempt. Your <strong>best</strong> and <strong>average</strong> times update after every try.</li></ul>
+</section>
+<section class="share" aria-label="Share this page">
+<p>Share this game</p>
+<div class="share-btns">
+<a class="share-pinterest" data-share="pinterest" href="https://pinterest.com/pin/create/button/" target="_blank" rel="noopener">📌 Pinterest</a>
+<a class="share-facebook" data-share="facebook" href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener">Facebook</a>
+<a class="share-x" data-share="x" href="https://twitter.com/intent/tweet" target="_blank" rel="noopener">X</a>
+<a class="share-whatsapp" data-share="whatsapp" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</section>
+<section class="related" aria-label="Related games"><h2>🎮 Related games</h2><div class="grid related-grid"><article class="card" data-title="snake" data-cats="arcade"><a class="thumb" href="snake.html" style="background:linear-gradient(135deg,#0f9b6c,#57cc5e)" aria-label="Play Snake"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><path d="M14 66 Q34 40 54 58 T92 34" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round"/><circle cx="94" cy="32" r="10" fill="#fff"/><circle cx="97" cy="29" r="2.4" fill="#0f9b6c"/><circle cx="26" cy="26" r="9" fill="#ff4757"/><path d="M26 17 q3-7 10-7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></a><div class="card-body"><div class="card-top"><span class="tag">Arcade</span><span class="controls-hint">Keyboard + touch</span></div><h3><a href="snake.html">Snake</a></h3><p>Guide the snake, eat the apples, and grow as long as you can without crashing.</p><a class="btn play" href="snake.html">▶ Play now</a></div></article><article class="card" data-title="flappy flight" data-cats="arcade"><a class="thumb" href="flappy.html" style="background:linear-gradient(135deg,#2193b0,#6dd5ed)" aria-label="Play Flappy Flight"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><circle cx="52" cy="56" r="27" fill="#fff"/><ellipse cx="40" cy="62" rx="15" ry="9" fill="#ffd93c" transform="rotate(-24 40 62)"/><circle cx="63" cy="48" r="4" fill="#17647c"/><path d="M77 54 L96 60 L77 68 Z" fill="#ff8c42"/><rect x="96" y="6" width="12" height="42" rx="4" fill="#1d976c"/><rect x="96" y="70" width="12" height="42" rx="4" fill="#1d976c"/></svg></a><div class="card-body"><div class="card-top"><span class="tag">Arcade</span><span class="controls-hint">Tap / space</span></div><h3><a href="flappy.html">Flappy Flight</a></h3><p>Tap to flap through the pipes. One hit and it is over — how far can you fly?</p><a class="btn play" href="flappy.html">▶ Play now</a></div></article><article class="card" data-title="dash runner" data-cats="arcade"><a class="thumb" href="runner.html" style="background:linear-gradient(135deg,#8e2de2,#ff6a95)" aria-label="Play Dash Runner"><span class="card-badge new">New</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><circle cx="66" cy="24" r="10" fill="#fff"/><path d="M62 36 L50 58 L68 66 L60 88 M50 58 L32 70 M62 42 L84 52 M62 42 L44 34" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 102 H108" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 9"/><rect x="94" y="78" width="15" height="22" rx="3" fill="#ffd93c"/></svg></a><div class="card-body"><div class="card-top"><span class="tag">Arcade</span><span class="controls-hint">Space / tap</span></div><h3><a href="runner.html">Dash Runner</a></h3><p>One-button endless runner: jump the blocks, ride the speed, beat your best.</p><a class="btn play" href="runner.html">▶ Play now</a></div></article><article class="card" data-title="2048" data-cats="puzzle"><a class="thumb" href="2048.html" style="background:linear-gradient(135deg,#f2994a,#f2c94c)" aria-label="Play 2048"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><g font-family="Arial,sans-serif" font-weight="900" font-size="17" text-anchor="middle"><rect x="16" y="16" width="38" height="38" rx="8" fill="#fff" opacity=".95"/><text x="35" y="41" fill="#e07b2a">2</text><rect x="60" y="16" width="38" height="38" rx="8" fill="#fff" opacity=".75"/><text x="79" y="41" fill="#e07b2a">0</text><rect x="16" y="60" width="38" height="38" rx="8" fill="#fff" opacity=".75"/><text x="35" y="85" fill="#e07b2a">4</text><rect x="60" y="60" width="38" height="38" rx="8" fill="#fff"/><text x="79" y="85" fill="#e07b2a">8</text></g></svg></a><div class="card-body"><div class="card-top"><span class="tag">Puzzle</span><span class="controls-hint">Arrows + swipe</span></div><h3><a href="2048.html">2048</a></h3><p>Slide the tiles, merge matching numbers, and chase the legendary 2048 tile.</p><a class="btn play" href="2048.html">▶ Play now</a></div></article></div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="foot-brand"><a class="logo" href="index.html">▶ Play<span>Nest</span><span class="dot">.</span></a><p>Free browser games — no downloads, no sign-up, works on phone and desktop.</p></div><nav aria-label="Categories"><h3>Categories</h3><a href="index.html?cat=arcade">Arcade games</a><a href="index.html?cat=puzzle">Puzzle games</a><a href="index.html?cat=racing">Racing games</a><a href="index.html?cat=shooting">Shooting games</a><a href="index.html?cat=clicker">Clicker games</a><a href="index.html?cat=brain">Brain games</a></nav><nav aria-label="All games"><h3>All games</h3><a href="snake.html">Snake</a><a href="2048.html">2048</a><a href="flappy.html">Flappy Flight</a><a href="idle-clicker.html">Coin Tycoon Clicker</a><a href="runner.html">Dash Runner</a><a href="target-shooter.html">Target Rush</a><a href="lane-racer.html">Lane Racer</a><a href="memory.html">Memory Match</a><a href="minesweeper.html">Minesweeper</a><a href="quiz.html">Quiz Challenge</a><a href="tic-tac-toe.html">Tic-Tac-Toe</a><a href="reaction.html">Reaction Time Test</a></nav></div><div class="wrap foot-base">© PlayNest · 12 free games · Play instantly in your browser</div></footer>
+<script>
+(function(){
+  var url = encodeURIComponent(window.location.href);
+  var title = encodeURIComponent(document.title);
+  var map = {
+    pinterest: 'https://pinterest.com/pin/create/button/?url=' + url + '&description=' + title,
+    facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + url,
+    x: 'https://twitter.com/intent/tweet?url=' + url + '&text=' + title,
+    whatsapp: 'https://wa.me/?text=' + title + '%20' + url
+  };
+  document.querySelectorAll('[data-share]').forEach(function(a){
+    var key = a.getAttribute('data-share');
+    if (map[key]) a.setAttribute('href', map[key]);
+  });
+})();
+</script>
+<script>
+(function(){
+var box=document.getElementById('box'),title=document.getElementById('boxTitle'),
+    sub=document.getElementById('boxSub'),msg=document.getElementById('msg'),
+    lastEl=document.getElementById('last'),bestEl=document.getElementById('best'),
+    avgEl=document.getElementById('average'),countEl=document.getElementById('count'),
+    attemptsEl=document.getElementById('attempts');
+var state='idle',timeoutId=null,startTime=0,results=[];
+function setBox(cls,t,s){
+  box.className='reaction-box'+(cls?' '+cls:'');
+  title.textContent=t;sub.textContent=s;
+}
+function verdict(ms){
+  if(ms<180)return '⚡ Lightning fast!';
+  if(ms<230)return '🔥 Very quick!';
+  if(ms<300)return '👍 Solid reactions.';
+  if(ms<400)return '🙂 A bit sleepy — try again.';
+  return '🐢 Keep practising!';
+}
+function updateStats(){
+  countEl.textContent=results.length;
+  if(!results.length){
+    lastEl.textContent=bestEl.textContent=avgEl.textContent='—';
+    attemptsEl.innerHTML='';return;
+  }
+  lastEl.textContent=results[results.length-1]+' ms';
+  bestEl.textContent=Math.min.apply(null,results)+' ms';
+  var avg=Math.round(results.reduce(function(a,b){return a+b;},0)/results.length);
+  avgEl.textContent=avg+' ms';
+  attemptsEl.innerHTML=results.slice(-10).map(function(r){return '<li>'+r+' ms</li>';}).join('');
+}
+function begin(){
+  state='waiting';
+  setBox('waiting','Wait for green…','Do not click yet!');
+  msg.textContent='';
+  timeoutId=setTimeout(function(){
+    state='ready';startTime=performance.now();
+    setBox('ready','CLICK!','As fast as you can!');
+  },1200+Math.random()*2800);
+}
+function press(){
+  if(state==='idle'||state==='done'){begin();return;}
+  if(state==='waiting'){
+    clearTimeout(timeoutId);state='done';
+    setBox('','Too soon! 😅','You clicked before green. Click to try again.');
+    msg.textContent='That attempt does not count.';
+    return;
+  }
+  if(state==='ready'){
+    var ms=Math.round(performance.now()-startTime);
+    results.push(ms);state='done';
+    setBox('',ms+' ms',verdict(ms)+' Click to go again.');
+    msg.textContent=verdict(ms);
+    updateStats();
+  }
+}
+box.addEventListener('pointerdown',function(e){e.preventDefault();press();});
+box.addEventListener('keydown',function(e){
+  if(e.key===' '||e.key==='Enter'){e.preventDefault();press();}
+});
+document.getElementById('resetBtn').addEventListener('click',function(){
+  clearTimeout(timeoutId);state='idle';results=[];updateStats();
+  setBox('','Click to start','Wait for green, then click as fast as you can.');
+  msg.textContent='';
+});
+updateStats();
+})();
+</script>
+</body>
+</html>

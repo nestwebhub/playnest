@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tic-Tac-Toe vs Computer — Play Free Online | PlayNest</title>
+<meta name="description" content="Play Tic-Tac-Toe against the computer free online. Choose Easy, Medium, or Hard — the Hard mode uses minimax and never loses. Can you force a draw?">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlayNest">
+<meta property="og:title" content="Tic-Tac-Toe vs Computer — Play Free Online | PlayNest">
+<meta property="og:description" content="Play Tic-Tac-Toe against the computer free online. Choose Easy, Medium, or Hard — the Hard mode uses minimax and never loses. Can you force a draw?">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Tic-Tac-Toe vs Computer — Play Free Online | PlayNest">
+<meta name="twitter:description" content="Play Tic-Tac-Toe against the computer free online. Choose Easy, Medium, or Hard — the Hard mode uses minimax and never loses. Can you force a draw?">
+<meta name="pinterest-rich-pin" content="true">
+<meta property="pinterest:description" content="Play Tic-Tac-Toe against the computer free online. Choose Easy, Medium, or Hard — the Hard mode uses minimax and never loses. Can you force a draw?">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav"><a class="logo" href="index.html" aria-label="PlayNest home">▶ Play<span>Nest</span><span class="dot">.</span></a><form class="nav-search" action="index.html" method="get" role="search"><input type="search" name="q" placeholder="Search games…" aria-label="Search games"></form><nav class="links" aria-label="Game categories"><a href="index.html">All Games</a><a href="index.html?cat=arcade">Arcade</a><a href="index.html?cat=puzzle">Puzzle</a><a href="index.html?cat=racing">Racing</a><a href="index.html?cat=shooting">Shooting</a><a href="index.html?cat=clicker">Clicker</a><a href="index.html?cat=brain">Brain</a></nav></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Games</a> <span aria-hidden="true">›</span> <a href="index.html?cat=brain">Brain</a> <span aria-hidden="true">›</span> <span aria-current="page">Tic-Tac-Toe</span></nav>
+<section class="game-head">
+<span class="tag">Brain</span>
+<h1>❌ Tic-Tac-Toe</h1>
+<p>The classic noughts and crosses, against a computer opponent. Warm up on Easy, then test yourself against Hard mode — it plays perfectly, so a draw is a victory.</p>
+</section>
+<section class="panel" aria-label="Tic-Tac-Toe game">
+<div class="hud">
+<div class="stat"><span class="label">You (X)</span><span class="value" id="scoreX">0</span></div>
+<div class="stat"><span class="label">Draws</span><span class="value" id="scoreD">0</span></div>
+<div class="stat"><span class="label">Computer (O)</span><span class="value" id="scoreO">0</span></div>
+</div>
+<div class="controls" style="margin:0 0 18px">
+<label for="difficulty" style="font-weight:700">Difficulty:</label>
+<select id="difficulty">
+<option value="easy">Easy</option>
+<option value="medium" selected>Medium</option>
+<option value="hard">Hard (unbeatable)</option>
+</select>
+</div>
+<div class="ttt-grid" id="grid" aria-label="Tic-Tac-Toe board"></div>
+<p class="message" id="msg">Your turn — you are X.</p>
+<div class="controls"><button class="btn" id="restartBtn">↻ New round</button><button class="btn secondary" id="resetScoreBtn">Reset scores</button></div>
+</section>
+<section class="howto">
+<h2>How to play</h2>
+<ul><li>You play <strong>X</strong> and always move first. Click any empty square.</li><li>Get three X's in a row — across, down, or diagonally — to win the round.</li><li><strong>Hard</strong> mode uses the minimax algorithm and cannot be beaten; aim for a draw. Scores are kept across rounds.</li></ul>
+</section>
+<section class="share" aria-label="Share this page">
+<p>Share this game</p>
+<div class="share-btns">
+<a class="share-pinterest" data-share="pinterest" href="https://pinterest.com/pin/create/button/" target="_blank" rel="noopener">📌 Pinterest</a>
+<a class="share-facebook" data-share="facebook" href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener">Facebook</a>
+<a class="share-x" data-share="x" href="https://twitter.com/intent/tweet" target="_blank" rel="noopener">X</a>
+<a class="share-whatsapp" data-share="whatsapp" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</section>
+<section class="related" aria-label="Related games"><h2>🎮 Related games</h2><div class="grid related-grid"><article class="card" data-title="memory match" data-cats="puzzle brain"><a class="thumb" href="memory.html" style="background:linear-gradient(135deg,#6c4cf1,#b06ab3)" aria-label="Play Memory Match"><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><rect x="16" y="22" width="44" height="64" rx="9" fill="#fff" opacity=".8" transform="rotate(-9 38 54)"/><rect x="54" y="22" width="44" height="64" rx="9" fill="#fff" transform="rotate(8 76 54)"/><text x="76" y="68" font-size="34" text-anchor="middle" fill="#6c4cf1">★</text><text x="37" y="66" font-size="30" text-anchor="middle" fill="#b06ab3">?</text></svg></a><div class="card-body"><div class="card-top"><span class="tag">Puzzle · Brain</span><span class="controls-hint">Mouse + touch</span></div><h3><a href="memory.html">Memory Match</a></h3><p>Flip the cards and find all eight matching pairs in as few moves as you can.</p><a class="btn play" href="memory.html">▶ Play now</a></div></article><article class="card" data-title="quiz challenge" data-cats="brain"><a class="thumb" href="quiz.html" style="background:linear-gradient(135deg,#11998e,#38ef7d)" aria-label="Play Quiz Challenge"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><path d="M20 18 h74 a8 8 0 0 1 8 8 v42 a8 8 0 0 1-8 8 H48 L28 96 V76 h-8 a8 8 0 0 1-8-8 V26 a8 8 0 0 1 8-8z" fill="#fff"/><text x="57" y="68" font-family="Arial,sans-serif" font-size="46" font-weight="900" fill="#0d7a6f" text-anchor="middle">?</text></svg></a><div class="card-body"><div class="card-top"><span class="tag">Brain</span><span class="controls-hint">Mouse + touch</span></div><h3><a href="quiz.html">Quiz Challenge</a></h3><p>Ten general-knowledge questions against the clock. How many can you get right?</p><a class="btn play" href="quiz.html">▶ Play now</a></div></article><article class="card" data-title="snake" data-cats="arcade"><a class="thumb" href="snake.html" style="background:linear-gradient(135deg,#0f9b6c,#57cc5e)" aria-label="Play Snake"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><path d="M14 66 Q34 40 54 58 T92 34" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round"/><circle cx="94" cy="32" r="10" fill="#fff"/><circle cx="97" cy="29" r="2.4" fill="#0f9b6c"/><circle cx="26" cy="26" r="9" fill="#ff4757"/><path d="M26 17 q3-7 10-7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></a><div class="card-body"><div class="card-top"><span class="tag">Arcade</span><span class="controls-hint">Keyboard + touch</span></div><h3><a href="snake.html">Snake</a></h3><p>Guide the snake, eat the apples, and grow as long as you can without crashing.</p><a class="btn play" href="snake.html">▶ Play now</a></div></article><article class="card" data-title="2048" data-cats="puzzle"><a class="thumb" href="2048.html" style="background:linear-gradient(135deg,#f2994a,#f2c94c)" aria-label="Play 2048"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><g font-family="Arial,sans-serif" font-weight="900" font-size="17" text-anchor="middle"><rect x="16" y="16" width="38" height="38" rx="8" fill="#fff" opacity=".95"/><text x="35" y="41" fill="#e07b2a">2</text><rect x="60" y="16" width="38" height="38" rx="8" fill="#fff" opacity=".75"/><text x="79" y="41" fill="#e07b2a">0</text><rect x="16" y="60" width="38" height="38" rx="8" fill="#fff" opacity=".75"/><text x="35" y="85" fill="#e07b2a">4</text><rect x="60" y="60" width="38" height="38" rx="8" fill="#fff"/><text x="79" y="85" fill="#e07b2a">8</text></g></svg></a><div class="card-body"><div class="card-top"><span class="tag">Puzzle</span><span class="controls-hint">Arrows + swipe</span></div><h3><a href="2048.html">2048</a></h3><p>Slide the tiles, merge matching numbers, and chase the legendary 2048 tile.</p><a class="btn play" href="2048.html">▶ Play now</a></div></article></div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="foot-brand"><a class="logo" href="index.html">▶ Play<span>Nest</span><span class="dot">.</span></a><p>Free browser games — no downloads, no sign-up, works on phone and desktop.</p></div><nav aria-label="Categories"><h3>Categories</h3><a href="index.html?cat=arcade">Arcade games</a><a href="index.html?cat=puzzle">Puzzle games</a><a href="index.html?cat=racing">Racing games</a><a href="index.html?cat=shooting">Shooting games</a><a href="index.html?cat=clicker">Clicker games</a><a href="index.html?cat=brain">Brain games</a></nav><nav aria-label="All games"><h3>All games</h3><a href="snake.html">Snake</a><a href="2048.html">2048</a><a href="flappy.html">Flappy Flight</a><a href="idle-clicker.html">Coin Tycoon Clicker</a><a href="runner.html">Dash Runner</a><a href="target-shooter.html">Target Rush</a><a href="lane-racer.html">Lane Racer</a><a href="memory.html">Memory Match</a><a href="minesweeper.html">Minesweeper</a><a href="quiz.html">Quiz Challenge</a><a href="tic-tac-toe.html">Tic-Tac-Toe</a><a href="reaction.html">Reaction Time Test</a></nav></div><div class="wrap foot-base">© PlayNest · 12 free games · Play instantly in your browser</div></footer>
+<script>
+(function(){
+  var url = encodeURIComponent(window.location.href);
+  var title = encodeURIComponent(document.title);
+  var map = {
+    pinterest: 'https://pinterest.com/pin/create/button/?url=' + url + '&description=' + title,
+    facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + url,
+    x: 'https://twitter.com/intent/tweet?url=' + url + '&text=' + title,
+    whatsapp: 'https://wa.me/?text=' + title + '%20' + url
+  };
+  document.querySelectorAll('[data-share]').forEach(function(a){
+    var key = a.getAttribute('data-share');
+    if (map[key]) a.setAttribute('href', map[key]);
+  });
+})();
+</script>
+<script>
+(function(){
+var LINES=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+var board,cells=[],gameOver=false,scores={X:0,O:0,D:0};
+var grid=document.getElementById('grid'),msg=document.getElementById('msg'),
+    diff=document.getElementById('difficulty');
+function winner(b){
+  for(var i=0;i<LINES.length;i++){
+    var L=LINES[i];
+    if(b[L[0]]&&b[L[0]]===b[L[1]]&&b[L[1]]===b[L[2]])return{w:b[L[0]],line:L};
+  }
+  return b.every(function(c){return c;})?{w:'D',line:null}:null;
+}
+function minimax(b,isMax,depth){
+  var r=winner(b);
+  if(r){if(r.w==='O')return 10-depth;if(r.w==='X')return depth-10;return 0;}
+  var best=isMax?-Infinity:Infinity;
+  for(var i=0;i<9;i++){
+    if(b[i])continue;
+    b[i]=isMax?'O':'X';
+    var s=minimax(b,!isMax,depth+1);
+    b[i]='';
+    best=isMax?Math.max(best,s):Math.min(best,s);
+  }
+  return best;
+}
+function bestMove(){
+  var best=-Infinity,move=-1;
+  for(var i=0;i<9;i++){
+    if(board[i])continue;
+    board[i]='O';
+    var s=minimax(board,false,0);
+    board[i]='';
+    if(s>best){best=s;move=i;}
+  }
+  return move;
+}
+function computerMove(){
+  var empty=board.map(function(v,i){return v?'':i;}).filter(function(v){return v!=='';});
+  if(!empty.length)return;
+  var d=diff.value,move;
+  if(d==='easy')move=empty[Math.floor(Math.random()*empty.length)];
+  else if(d==='medium'&&Math.random()<0.45)move=empty[Math.floor(Math.random()*empty.length)];
+  else move=bestMove();
+  place(move,'O');
+}
+function render(winLine){
+  cells.forEach(function(c,i){
+    c.textContent=board[i];
+    c.className='ttt-cell'+(board[i]==='O'?' o':'')+(winLine&&winLine.indexOf(i)>-1?' win':'');
+  });
+  document.getElementById('scoreX').textContent=scores.X;
+  document.getElementById('scoreO').textContent=scores.O;
+  document.getElementById('scoreD').textContent=scores.D;
+}
+function place(i,who){
+  board[i]=who;
+  var r=winner(board);
+  if(r){
+    gameOver=true;scores[r.w]++;
+    msg.textContent=r.w==='D'?"🤝 It's a draw!":(r.w==='X'?'🎉 You win! Well played.':'🤖 Computer wins. Try again!');
+    render(r.line);return;
+  }
+  render(null);
+  msg.textContent=who==='X'?'Computer is thinking…':'Your turn — you are X.';
+}
+function setup(){
+  board=['','','','','','','','',''];gameOver=false;
+  grid.innerHTML='';cells=[];
+  for(var i=0;i<9;i++){
+    (function(i){
+      var b=document.createElement('button');
+      b.className='ttt-cell';b.setAttribute('aria-label','Cell '+(i+1));
+      b.addEventListener('click',function(){
+        if(gameOver||board[i])return;
+        place(i,'X');
+        if(!gameOver)setTimeout(computerMove,350);
+      });
+      grid.appendChild(b);cells.push(b);
+    })(i);
+  }
+  msg.textContent='Your turn — you are X.';
+  render(null);
+}
+document.getElementById('restartBtn').addEventListener('click',setup);
+document.getElementById('resetScoreBtn').addEventListener('click',function(){scores={X:0,O:0,D:0};setup();});
+diff.addEventListener('change',setup);
+setup();
+})();
+</script>
+</body>
+</html>

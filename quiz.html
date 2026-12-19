@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Challenge — General Knowledge Quiz | PlayNest</title>
+<meta name="description" content="Take the PlayNest Quiz Challenge: 20 general-knowledge questions with a 20-second timer each, speed bonuses, and instant feedback. Free, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlayNest">
+<meta property="og:title" content="Quiz Challenge — General Knowledge Quiz | PlayNest">
+<meta property="og:description" content="Take the PlayNest Quiz Challenge: 20 general-knowledge questions with a 20-second timer each, speed bonuses, and instant feedback. Free, no sign-up.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Quiz Challenge — General Knowledge Quiz | PlayNest">
+<meta name="twitter:description" content="Take the PlayNest Quiz Challenge: 20 general-knowledge questions with a 20-second timer each, speed bonuses, and instant feedback. Free, no sign-up.">
+<meta name="pinterest-rich-pin" content="true">
+<meta property="pinterest:description" content="Take the PlayNest Quiz Challenge: 20 general-knowledge questions with a 20-second timer each, speed bonuses, and instant feedback. Free, no sign-up.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav"><a class="logo" href="index.html" aria-label="PlayNest home">▶ Play<span>Nest</span><span class="dot">.</span></a><form class="nav-search" action="index.html" method="get" role="search"><input type="search" name="q" placeholder="Search games…" aria-label="Search games"></form><nav class="links" aria-label="Game categories"><a href="index.html">All Games</a><a href="index.html?cat=arcade">Arcade</a><a href="index.html?cat=puzzle">Puzzle</a><a href="index.html?cat=racing">Racing</a><a href="index.html?cat=shooting">Shooting</a><a href="index.html?cat=clicker">Clicker</a><a href="index.html?cat=brain">Brain</a></nav></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Games</a> <span aria-hidden="true">›</span> <a href="index.html?cat=brain">Brain</a> <span aria-hidden="true">›</span> <span aria-current="page">Quiz Challenge</span></nav>
+<section class="game-head">
+<span class="tag">Brain</span>
+<h1>🧠 Quiz Challenge</h1>
+<p>Twenty general-knowledge questions covering geography, science, history, sport, and more. Answer fast for bonus points — the clock is ticking!</p>
+</section>
+<section class="panel" aria-label="Quiz Challenge game">
+<div class="hud">
+<div class="stat"><span class="label">Question</span><span class="value" id="qnum">–</span></div>
+<div class="stat"><span class="label">Score</span><span class="value" id="score">0</span></div>
+<div class="stat"><span class="label">Time left</span><span class="value" id="time">20</span></div>
+</div>
+<div class="quiz-progress"><div class="quiz-bar" id="bar"></div></div>
+<div id="quizArea">
+<p class="quiz-q">Ready to test your general knowledge?</p>
+<p style="color:var(--muted)">20 questions · 20 seconds each · 100 points per correct answer, plus a speed bonus.</p>
+<div class="controls"><button class="btn" id="startBtn">▶ Start quiz</button></div>
+</div>
+<p class="message" id="msg"></p>
+<div class="controls"><button class="btn secondary" id="restartBtn" hidden>↻ Play again</button></div>
+</section>
+<section class="howto">
+<h2>How to play</h2>
+<ul><li>You get <strong>20 questions</strong>, each with four possible answers and a <strong>20-second</strong> timer.</li><li>A correct answer scores <strong>100 points</strong> plus <strong>5 points per second</strong> left on the clock.</li><li>Questions and answers are shuffled every run, so no two quizzes play the same.</li></ul>
+</section>
+<section class="share" aria-label="Share this page">
+<p>Share this game</p>
+<div class="share-btns">
+<a class="share-pinterest" data-share="pinterest" href="https://pinterest.com/pin/create/button/" target="_blank" rel="noopener">📌 Pinterest</a>
+<a class="share-facebook" data-share="facebook" href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener">Facebook</a>
+<a class="share-x" data-share="x" href="https://twitter.com/intent/tweet" target="_blank" rel="noopener">X</a>
+<a class="share-whatsapp" data-share="whatsapp" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</section>
+<section class="related" aria-label="Related games"><h2>🎮 Related games</h2><div class="grid related-grid"><article class="card" data-title="memory match" data-cats="puzzle brain"><a class="thumb" href="memory.html" style="background:linear-gradient(135deg,#6c4cf1,#b06ab3)" aria-label="Play Memory Match"><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><rect x="16" y="22" width="44" height="64" rx="9" fill="#fff" opacity=".8" transform="rotate(-9 38 54)"/><rect x="54" y="22" width="44" height="64" rx="9" fill="#fff" transform="rotate(8 76 54)"/><text x="76" y="68" font-size="34" text-anchor="middle" fill="#6c4cf1">★</text><text x="37" y="66" font-size="30" text-anchor="middle" fill="#b06ab3">?</text></svg></a><div class="card-body"><div class="card-top"><span class="tag">Puzzle · Brain</span><span class="controls-hint">Mouse + touch</span></div><h3><a href="memory.html">Memory Match</a></h3><p>Flip the cards and find all eight matching pairs in as few moves as you can.</p><a class="btn play" href="memory.html">▶ Play now</a></div></article><article class="card" data-title="tic-tac-toe" data-cats="brain"><a class="thumb" href="tic-tac-toe.html" style="background:linear-gradient(135deg,#fc4a1a,#f7b733)" aria-label="Play Tic-Tac-Toe"><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><path d="M42 12 V102 M72 12 V102 M12 42 H102 M12 72 H102" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M18 18 l18 18 M36 18 L18 36" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="87" cy="87" r="11" fill="none" stroke="#fff" stroke-width="7"/></svg></a><div class="card-body"><div class="card-top"><span class="tag">Brain</span><span class="controls-hint">Mouse + touch</span></div><h3><a href="tic-tac-toe.html">Tic-Tac-Toe</a></h3><p>The classic noughts and crosses against the computer. Pick your difficulty.</p><a class="btn play" href="tic-tac-toe.html">▶ Play now</a></div></article><article class="card" data-title="snake" data-cats="arcade"><a class="thumb" href="snake.html" style="background:linear-gradient(135deg,#0f9b6c,#57cc5e)" aria-label="Play Snake"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><path d="M14 66 Q34 40 54 58 T92 34" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round"/><circle cx="94" cy="32" r="10" fill="#fff"/><circle cx="97" cy="29" r="2.4" fill="#0f9b6c"/><circle cx="26" cy="26" r="9" fill="#ff4757"/><path d="M26 17 q3-7 10-7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></a><div class="card-body"><div class="card-top"><span class="tag">Arcade</span><span class="controls-hint">Keyboard + touch</span></div><h3><a href="snake.html">Snake</a></h3><p>Guide the snake, eat the apples, and grow as long as you can without crashing.</p><a class="btn play" href="snake.html">▶ Play now</a></div></article><article class="card" data-title="2048" data-cats="puzzle"><a class="thumb" href="2048.html" style="background:linear-gradient(135deg,#f2994a,#f2c94c)" aria-label="Play 2048"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><g font-family="Arial,sans-serif" font-weight="900" font-size="17" text-anchor="middle"><rect x="16" y="16" width="38" height="38" rx="8" fill="#fff" opacity=".95"/><text x="35" y="41" fill="#e07b2a">2</text><rect x="60" y="16" width="38" height="38" rx="8" fill="#fff" opacity=".75"/><text x="79" y="41" fill="#e07b2a">0</text><rect x="16" y="60" width="38" height="38" rx="8" fill="#fff" opacity=".75"/><text x="35" y="85" fill="#e07b2a">4</text><rect x="60" y="60" width="38" height="38" rx="8" fill="#fff"/><text x="79" y="85" fill="#e07b2a">8</text></g></svg></a><div class="card-body"><div class="card-top"><span class="tag">Puzzle</span><span class="controls-hint">Arrows + swipe</span></div><h3><a href="2048.html">2048</a></h3><p>Slide the tiles, merge matching numbers, and chase the legendary 2048 tile.</p><a class="btn play" href="2048.html">▶ Play now</a></div></article></div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="foot-brand"><a class="logo" href="index.html">▶ Play<span>Nest</span><span class="dot">.</span></a><p>Free browser games — no downloads, no sign-up, works on phone and desktop.</p></div><nav aria-label="Categories"><h3>Categories</h3><a href="index.html?cat=arcade">Arcade games</a><a href="index.html?cat=puzzle">Puzzle games</a><a href="index.html?cat=racing">Racing games</a><a href="index.html?cat=shooting">Shooting games</a><a href="index.html?cat=clicker">Clicker games</a><a href="index.html?cat=brain">Brain games</a></nav><nav aria-label="All games"><h3>All games</h3><a href="snake.html">Snake</a><a href="2048.html">2048</a><a href="flappy.html">Flappy Flight</a><a href="idle-clicker.html">Coin Tycoon Clicker</a><a href="runner.html">Dash Runner</a><a href="target-shooter.html">Target Rush</a><a href="lane-racer.html">Lane Racer</a><a href="memory.html">Memory Match</a><a href="minesweeper.html">Minesweeper</a><a href="quiz.html">Quiz Challenge</a><a href="tic-tac-toe.html">Tic-Tac-Toe</a><a href="reaction.html">Reaction Time Test</a></nav></div><div class="wrap foot-base">© PlayNest · 12 free games · Play instantly in your browser</div></footer>
+<script>
+(function(){
+  var url = encodeURIComponent(window.location.href);
+  var title = encodeURIComponent(document.title);
+  var map = {
+    pinterest: 'https://pinterest.com/pin/create/button/?url=' + url + '&description=' + title,
+    facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + url,
+    x: 'https://twitter.com/intent/tweet?url=' + url + '&text=' + title,
+    whatsapp: 'https://wa.me/?text=' + title + '%20' + url
+  };
+  document.querySelectorAll('[data-share]').forEach(function(a){
+    var key = a.getAttribute('data-share');
+    if (map[key]) a.setAttribute('href', map[key]);
+  });
+})();
+</script>
+<script>
+(function(){
+var QUESTIONS=[
+{q:'What is the capital of Australia?',o:['Sydney','Canberra','Melbourne','Perth'],a:1},
+{q:'Which planet is known as the Red Planet?',o:['Venus','Jupiter','Mars','Saturn'],a:2},
+{q:'How many sides does a hexagon have?',o:['Five','Six','Seven','Eight'],a:1},
+{q:'Who painted the Mona Lisa?',o:['Vincent van Gogh','Pablo Picasso','Leonardo da Vinci','Claude Monet'],a:2},
+{q:'What is the chemical symbol for gold?',o:['Ag','Fe','Gd','Au'],a:3},
+{q:'Which is the largest ocean on Earth?',o:['Atlantic','Indian','Arctic','Pacific'],a:3},
+{q:'In which year did humans first land on the Moon?',o:['1965','1969','1972','1975'],a:1},
+{q:'What is 15% of 200?',o:['20','25','30','35'],a:2},
+{q:'Which animal is known as the "ship of the desert"?',o:['Horse','Camel','Elephant','Donkey'],a:1},
+{q:'How many continents are there on Earth?',o:['Five','Six','Seven','Eight'],a:2},
+{q:'Which language has the most native speakers?',o:['English','Hindi','Spanish','Mandarin Chinese'],a:3},
+{q:'What is the smallest prime number?',o:['0','1','2','3'],a:2},
+{q:'Which organ pumps blood around the human body?',o:['Liver','Brain','Heart','Lung'],a:2},
+{q:'The Great Wall is located in which country?',o:['Japan','China','Korea','Mongolia'],a:1},
+{q:'How many minutes are there in 2.5 hours?',o:['120','140','150','160'],a:2},
+{q:'Which gas do plants absorb from the air?',o:['Oxygen','Nitrogen','Carbon dioxide','Hydrogen'],a:2},
+{q:'Who wrote the play Romeo and Juliet?',o:['Charles Dickens','William Shakespeare','Jane Austen','Mark Twain'],a:1},
+{q:'What is the longest river in the world?',o:['Amazon','Yangtze','Mississippi','Nile'],a:3},
+{q:'How many players of one team are on a football (soccer) pitch at once?',o:['9','10','11','12'],a:2},
+{q:'Which instrument measures temperature?',o:['Barometer','Thermometer','Altimeter','Hygrometer'],a:1}
+];
+var area=document.getElementById('quizArea'),msg=document.getElementById('msg'),
+    qnum=document.getElementById('qnum'),scoreEl=document.getElementById('score'),
+    timeEl=document.getElementById('time'),bar=document.getElementById('bar'),
+    restartBtn=document.getElementById('restartBtn');
+var order=[],idx=0,score=0,correct=0,timeLeft=20,timer=null,locked=false;
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function start(){
+  order=shuffle(QUESTIONS.slice());idx=0;score=0;correct=0;
+  scoreEl.textContent='0';restartBtn.hidden=true;msg.textContent='';
+  show();
+}
+function show(){
+  clearInterval(timer);locked=false;timeLeft=20;timeEl.textContent=timeLeft;
+  var item=order[idx];
+  qnum.textContent=(idx+1)+' / '+order.length;
+  bar.style.width=(idx/order.length*100)+'%';
+  var opts=shuffle(item.o.map(function(text,i){return{text:text,ok:i===item.a};}));
+  area.innerHTML='';
+  var p=document.createElement('p');p.className='quiz-q';p.textContent=item.q;
+  area.appendChild(p);
+  var wrap=document.createElement('div');wrap.className='quiz-opts';
+  opts.forEach(function(opt){
+    var b=document.createElement('button');
+    b.className='quiz-opt';b.textContent=opt.text;
+    b.addEventListener('click',function(){answer(b,opt.ok,wrap);});
+    wrap.appendChild(b);
+  });
+  area.appendChild(wrap);
+  timer=setInterval(function(){
+    timeLeft--;timeEl.textContent=timeLeft;
+    if(timeLeft<=0){clearInterval(timer);answer(null,false,wrap);}
+  },1000);
+}
+function answer(btn,ok,wrap){
+  if(locked)return;locked=true;clearInterval(timer);
+  var buttons=wrap.querySelectorAll('.quiz-opt');
+  var item=order[idx];
+  buttons.forEach(function(b){
+    b.disabled=true;
+    if(b.textContent===item.o[item.a])b.classList.add('correct');
+  });
+  if(ok){
+    correct++;
+    var gained=100+timeLeft*5;score+=gained;scoreEl.textContent=score;
+    msg.textContent='✅ Correct! +'+gained+' points.';
+  }else{
+    if(btn)btn.classList.add('wrong');
+    msg.textContent=btn?'❌ Not quite — the correct answer is highlighted.':"⏰ Time's up! The correct answer is highlighted.";
+  }
+  setTimeout(function(){
+    idx++;
+    if(idx<order.length)show();else finish();
+  },1600);
+}
+function finish(){
+  bar.style.width='100%';qnum.textContent=order.length+' / '+order.length;
+  timeEl.textContent='–';
+  var verdict=correct>=17?'🏆 Quiz master!':correct>=12?'🎉 Great knowledge!':correct>=7?'👍 Not bad at all!':'🌱 Keep practising!';
+  area.innerHTML='<p class="quiz-q">'+verdict+'</p><p style="color:var(--muted)">You answered <strong>'+correct+' of '+order.length+'</strong> questions correctly and scored <strong>'+score+' points</strong>.</p>';
+  msg.textContent='Press Play again for a reshuffled quiz.';
+  restartBtn.hidden=false;
+}
+document.getElementById('startBtn').addEventListener('click',start);
+restartBtn.addEventListener('click',start);
+})();
+</script>
+</body>
+</html>

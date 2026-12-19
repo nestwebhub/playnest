@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minesweeper — Play Free Online (9×9) | PlayNest</title>
+<meta name="description" content="Play classic Minesweeper free online: a 9×9 board with 10 mines, safe first click, flags by right-click, long-press, or flag mode. Clear the field fast!">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlayNest">
+<meta property="og:title" content="Minesweeper — Play Free Online (9×9) | PlayNest">
+<meta property="og:description" content="Play classic Minesweeper free online: a 9×9 board with 10 mines, safe first click, flags by right-click, long-press, or flag mode. Clear the field fast!">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Minesweeper — Play Free Online (9×9) | PlayNest">
+<meta name="twitter:description" content="Play classic Minesweeper free online: a 9×9 board with 10 mines, safe first click, flags by right-click, long-press, or flag mode. Clear the field fast!">
+<meta name="pinterest-rich-pin" content="true">
+<meta property="pinterest:description" content="Play classic Minesweeper free online: a 9×9 board with 10 mines, safe first click, flags by right-click, long-press, or flag mode. Clear the field fast!">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav"><a class="logo" href="index.html" aria-label="PlayNest home">▶ Play<span>Nest</span><span class="dot">.</span></a><form class="nav-search" action="index.html" method="get" role="search"><input type="search" name="q" placeholder="Search games…" aria-label="Search games"></form><nav class="links" aria-label="Game categories"><a href="index.html">All Games</a><a href="index.html?cat=arcade">Arcade</a><a href="index.html?cat=puzzle">Puzzle</a><a href="index.html?cat=racing">Racing</a><a href="index.html?cat=shooting">Shooting</a><a href="index.html?cat=clicker">Clicker</a><a href="index.html?cat=brain">Brain</a></nav></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Games</a> <span aria-hidden="true">›</span> <a href="index.html?cat=puzzle">Puzzle</a> <span aria-hidden="true">›</span> <span aria-current="page">Minesweeper</span></nav>
+<section class="game-head">
+<span class="tag">Puzzle</span>
+<h1>💣 Minesweeper</h1>
+<p>The beloved logic puzzle. Ten mines hide in the 9×9 field; every number tells you how many mines touch that square. Deduce, flag, and clear the board without a boom.</p>
+</section>
+<section class="panel" aria-label="Minesweeper game">
+<div class="hud">
+<div class="stat"><span class="label">Mines left</span><span class="value" id="minesLeft">10</span></div>
+<div class="stat"><span class="label">Time</span><span class="value" id="time">0:00</span></div>
+<div class="stat"><span class="label">Best time</span><span class="value" id="best">—</span></div>
+</div>
+<div class="mine-grid" id="grid" aria-label="Minesweeper board"></div>
+<p class="message" id="msg">Click a square to reveal it. Your first click is always safe.</p>
+<div class="controls">
+<button class="btn" id="restartBtn">↻ New game</button>
+<button class="btn secondary" id="flagBtn" aria-pressed="false">🚩 Flag mode: OFF</button>
+</div>
+</section>
+<section class="howto">
+<h2>How to play</h2>
+<ul><li><strong>Click / tap</strong> to reveal a square. Your first click is guaranteed safe, and empty areas open automatically.</li><li>A number shows how many of the eight neighbouring squares hide mines. Use logic to work out the rest.</li><li>Flag suspected mines with <strong>right-click</strong>, a <strong>long-press</strong>, or the <strong>Flag mode</strong> toggle. Reveal every safe square to win.</li></ul>
+</section>
+<section class="share" aria-label="Share this page">
+<p>Share this game</p>
+<div class="share-btns">
+<a class="share-pinterest" data-share="pinterest" href="https://pinterest.com/pin/create/button/" target="_blank" rel="noopener">📌 Pinterest</a>
+<a class="share-facebook" data-share="facebook" href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener">Facebook</a>
+<a class="share-x" data-share="x" href="https://twitter.com/intent/tweet" target="_blank" rel="noopener">X</a>
+<a class="share-whatsapp" data-share="whatsapp" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</section>
+<section class="related" aria-label="Related games"><h2>🎮 Related games</h2><div class="grid related-grid"><article class="card" data-title="2048" data-cats="puzzle"><a class="thumb" href="2048.html" style="background:linear-gradient(135deg,#f2994a,#f2c94c)" aria-label="Play 2048"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><g font-family="Arial,sans-serif" font-weight="900" font-size="17" text-anchor="middle"><rect x="16" y="16" width="38" height="38" rx="8" fill="#fff" opacity=".95"/><text x="35" y="41" fill="#e07b2a">2</text><rect x="60" y="16" width="38" height="38" rx="8" fill="#fff" opacity=".75"/><text x="79" y="41" fill="#e07b2a">0</text><rect x="16" y="60" width="38" height="38" rx="8" fill="#fff" opacity=".75"/><text x="35" y="85" fill="#e07b2a">4</text><rect x="60" y="60" width="38" height="38" rx="8" fill="#fff"/><text x="79" y="85" fill="#e07b2a">8</text></g></svg></a><div class="card-body"><div class="card-top"><span class="tag">Puzzle</span><span class="controls-hint">Arrows + swipe</span></div><h3><a href="2048.html">2048</a></h3><p>Slide the tiles, merge matching numbers, and chase the legendary 2048 tile.</p><a class="btn play" href="2048.html">▶ Play now</a></div></article><article class="card" data-title="memory match" data-cats="puzzle brain"><a class="thumb" href="memory.html" style="background:linear-gradient(135deg,#6c4cf1,#b06ab3)" aria-label="Play Memory Match"><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><rect x="16" y="22" width="44" height="64" rx="9" fill="#fff" opacity=".8" transform="rotate(-9 38 54)"/><rect x="54" y="22" width="44" height="64" rx="9" fill="#fff" transform="rotate(8 76 54)"/><text x="76" y="68" font-size="34" text-anchor="middle" fill="#6c4cf1">★</text><text x="37" y="66" font-size="30" text-anchor="middle" fill="#b06ab3">?</text></svg></a><div class="card-body"><div class="card-top"><span class="tag">Puzzle · Brain</span><span class="controls-hint">Mouse + touch</span></div><h3><a href="memory.html">Memory Match</a></h3><p>Flip the cards and find all eight matching pairs in as few moves as you can.</p><a class="btn play" href="memory.html">▶ Play now</a></div></article><article class="card" data-title="snake" data-cats="arcade"><a class="thumb" href="snake.html" style="background:linear-gradient(135deg,#0f9b6c,#57cc5e)" aria-label="Play Snake"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><path d="M14 66 Q34 40 54 58 T92 34" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round"/><circle cx="94" cy="32" r="10" fill="#fff"/><circle cx="97" cy="29" r="2.4" fill="#0f9b6c"/><circle cx="26" cy="26" r="9" fill="#ff4757"/><path d="M26 17 q3-7 10-7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></a><div class="card-body"><div class="card-top"><span class="tag">Arcade</span><span class="controls-hint">Keyboard + touch</span></div><h3><a href="snake.html">Snake</a></h3><p>Guide the snake, eat the apples, and grow as long as you can without crashing.</p><a class="btn play" href="snake.html">▶ Play now</a></div></article><article class="card" data-title="flappy flight" data-cats="arcade"><a class="thumb" href="flappy.html" style="background:linear-gradient(135deg,#2193b0,#6dd5ed)" aria-label="Play Flappy Flight"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><circle cx="52" cy="56" r="27" fill="#fff"/><ellipse cx="40" cy="62" rx="15" ry="9" fill="#ffd93c" transform="rotate(-24 40 62)"/><circle cx="63" cy="48" r="4" fill="#17647c"/><path d="M77 54 L96 60 L77 68 Z" fill="#ff8c42"/><rect x="96" y="6" width="12" height="42" rx="4" fill="#1d976c"/><rect x="96" y="70" width="12" height="42" rx="4" fill="#1d976c"/></svg></a><div class="card-body"><div class="card-top"><span class="tag">Arcade</span><span class="controls-hint">Tap / space</span></div><h3><a href="flappy.html">Flappy Flight</a></h3><p>Tap to flap through the pipes. One hit and it is over — how far can you fly?</p><a class="btn play" href="flappy.html">▶ Play now</a></div></article></div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="foot-brand"><a class="logo" href="index.html">▶ Play<span>Nest</span><span class="dot">.</span></a><p>Free browser games — no downloads, no sign-up, works on phone and desktop.</p></div><nav aria-label="Categories"><h3>Categories</h3><a href="index.html?cat=arcade">Arcade games</a><a href="index.html?cat=puzzle">Puzzle games</a><a href="index.html?cat=racing">Racing games</a><a href="index.html?cat=shooting">Shooting games</a><a href="index.html?cat=clicker">Clicker games</a><a href="index.html?cat=brain">Brain games</a></nav><nav aria-label="All games"><h3>All games</h3><a href="snake.html">Snake</a><a href="2048.html">2048</a><a href="flappy.html">Flappy Flight</a><a href="idle-clicker.html">Coin Tycoon Clicker</a><a href="runner.html">Dash Runner</a><a href="target-shooter.html">Target Rush</a><a href="lane-racer.html">Lane Racer</a><a href="memory.html">Memory Match</a><a href="minesweeper.html">Minesweeper</a><a href="quiz.html">Quiz Challenge</a><a href="tic-tac-toe.html">Tic-Tac-Toe</a><a href="reaction.html">Reaction Time Test</a></nav></div><div class="wrap foot-base">© PlayNest · 12 free games · Play instantly in your browser</div></footer>
+<script>
+(function(){
+  var url = encodeURIComponent(window.location.href);
+  var title = encodeURIComponent(document.title);
+  var map = {
+    pinterest: 'https://pinterest.com/pin/create/button/?url=' + url + '&description=' + title,
+    facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + url,
+    x: 'https://twitter.com/intent/tweet?url=' + url + '&text=' + title,
+    whatsapp: 'https://wa.me/?text=' + title + '%20' + url
+  };
+  document.querySelectorAll('[data-share]').forEach(function(a){
+    var key = a.getAttribute('data-share');
+    if (map[key]) a.setAttribute('href', map[key]);
+  });
+})();
+</script>
+<script>
+(function(){
+var SIZE=9,MINES=10;
+var grid=document.getElementById('grid'),msg=document.getElementById('msg'),
+    minesEl=document.getElementById('minesLeft'),timeEl=document.getElementById('time'),
+    bestEl=document.getElementById('best'),flagBtn=document.getElementById('flagBtn');
+var cells=[],mines=new Set(),revealed=new Set(),flagged=new Set();
+var started=false,over=false,flagMode=false,seconds=0,timer=null,best=null,suppressClick=0;
+var COLORS=['','#2470c9','#1d9e57','#e05252','#6c4cf1','#b7791f','#0e9aa7','#333','#888'];
+function fmt(s){return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2);}
+function neighbors(i){
+  var r=Math.floor(i/SIZE),c=i%SIZE,out=[];
+  for(var dr=-1;dr<=1;dr++)for(var dc=-1;dc<=1;dc++){
+    if(!dr&&!dc)continue;
+    var nr=r+dr,nc=c+dc;
+    if(nr>=0&&nr<SIZE&&nc>=0&&nc<SIZE)out.push(nr*SIZE+nc);
+  }
+  return out;
+}
+function setup(){
+  clearInterval(timer);timer=null;started=false;over=false;seconds=0;
+  mines=new Set();revealed=new Set();flagged=new Set();cells=[];
+  timeEl.textContent='0:00';minesEl.textContent=MINES;
+  msg.textContent='Click a square to reveal it. Your first click is always safe.';
+  grid.innerHTML='';
+  for(var i=0;i<SIZE*SIZE;i++){
+    (function(i){
+      var b=document.createElement('button');
+      b.className='mine-cell';b.setAttribute('aria-label','Square '+(i+1));
+      b.addEventListener('click',function(){
+        if(Date.now()-suppressClick<400)return;
+        if(flagMode)toggleFlag(i);else reveal(i);
+      });
+      b.addEventListener('contextmenu',function(e){e.preventDefault();toggleFlag(i);});
+      var pressTimer=null;
+      b.addEventListener('touchstart',function(){
+        pressTimer=setTimeout(function(){toggleFlag(i);suppressClick=Date.now();pressTimer=null;},500);
+      },{passive:true});
+      b.addEventListener('touchend',function(){if(pressTimer)clearTimeout(pressTimer);},{passive:true});
+      grid.appendChild(b);cells.push(b);
+    })(i);
+  }
+}
+function plantMines(safe){
+  var banned=new Set([safe].concat(neighbors(safe)));
+  while(mines.size<MINES){
+    var i=Math.floor(Math.random()*SIZE*SIZE);
+    if(!banned.has(i))mines.add(i);
+  }
+}
+function count(i){return neighbors(i).filter(function(n){return mines.has(n);}).length;}
+function toggleFlag(i){
+  if(over||revealed.has(i))return;
+  if(flagged.has(i)){flagged.delete(i);cells[i].textContent='';cells[i].classList.remove('flagged');}
+  else{flagged.add(i);cells[i].textContent='🚩';cells[i].classList.add('flagged');}
+  minesEl.textContent=MINES-flagged.size;
+}
+function reveal(i){
+  if(over||revealed.has(i)||flagged.has(i))return;
+  if(!started){
+    started=true;plantMines(i);
+    timer=setInterval(function(){seconds++;timeEl.textContent=fmt(seconds);},1000);
+  }
+  if(mines.has(i)){lose(i);return;}
+  var stack=[i];
+  while(stack.length){
+    var cur=stack.pop();
+    if(revealed.has(cur)||flagged.has(cur))continue;
+    revealed.add(cur);
+    var n=count(cur),cell=cells[cur];
+    cell.classList.add('open');
+    cell.textContent=n?n:'';
+    cell.style.color=COLORS[n];
+    if(n===0)neighbors(cur).forEach(function(x){stack.push(x);});
+  }
+  if(revealed.size===SIZE*SIZE-MINES)win();
+}
+function showMines(hit){
+  mines.forEach(function(m){
+    cells[m].classList.add('mine');cells[m].textContent='💣';
+  });
+  if(hit!==undefined&&hit!==null)cells[hit].textContent='💥';
+}
+function lose(hit){
+  over=true;clearInterval(timer);showMines(hit);
+  msg.textContent='💥 Boom! You hit a mine. Press New game to try again.';
+}
+function win(){
+  over=true;clearInterval(timer);
+  if(best===null||seconds<best){best=seconds;bestEl.textContent=fmt(best);}
+  msg.textContent='🎉 You cleared the field in '+fmt(seconds)+'! Press New game to play again.';
+}
+flagBtn.addEventListener('click',function(){
+  flagMode=!flagMode;
+  flagBtn.textContent='🚩 Flag mode: '+(flagMode?'ON':'OFF');
+  flagBtn.setAttribute('aria-pressed',flagMode);
+  msg.textContent=flagMode?'Flag mode on: tap squares to plant or remove flags.':'Flag mode off: tap squares to reveal them.';
+});
+document.getElementById('restartBtn').addEventListener('click',setup);
+setup();
+})();
+</script>
+</body>
+</html>

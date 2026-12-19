@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2048 Game — Play Free Online | PlayNest</title>
+<meta name="description" content="Play 2048 free in your browser. Slide and merge numbered tiles to reach 2048. Arrow keys, WASD, swipe, and touch buttons supported — no download needed.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlayNest">
+<meta property="og:title" content="2048 Game — Play Free Online | PlayNest">
+<meta property="og:description" content="Play 2048 free in your browser. Slide and merge numbered tiles to reach 2048. Arrow keys, WASD, swipe, and touch buttons supported — no download needed.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="2048 Game — Play Free Online | PlayNest">
+<meta name="twitter:description" content="Play 2048 free in your browser. Slide and merge numbered tiles to reach 2048. Arrow keys, WASD, swipe, and touch buttons supported — no download needed.">
+<meta name="pinterest-rich-pin" content="true">
+<meta property="pinterest:description" content="Play 2048 free in your browser. Slide and merge numbered tiles to reach 2048. Arrow keys, WASD, swipe, and touch buttons supported — no download needed.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav"><a class="logo" href="index.html" aria-label="PlayNest home">▶ Play<span>Nest</span><span class="dot">.</span></a><form class="nav-search" action="index.html" method="get" role="search"><input type="search" name="q" placeholder="Search games…" aria-label="Search games"></form><nav class="links" aria-label="Game categories"><a href="index.html">All Games</a><a href="index.html?cat=arcade">Arcade</a><a href="index.html?cat=puzzle">Puzzle</a><a href="index.html?cat=racing">Racing</a><a href="index.html?cat=shooting">Shooting</a><a href="index.html?cat=clicker">Clicker</a><a href="index.html?cat=brain">Brain</a></nav></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Games</a> <span aria-hidden="true">›</span> <a href="index.html?cat=puzzle">Puzzle</a> <span aria-hidden="true">›</span> <span aria-current="page">2048</span></nav>
+<section class="game-head">
+<span class="tag">Puzzle</span>
+<h1>🔢 2048</h1>
+<p>The addictive number puzzle. Slide tiles together to double them — 2 + 2 = 4, 4 + 4 = 8 — and build your way up to the 2048 tile before the board fills.</p>
+</section>
+<section class="panel" aria-label="2048 game">
+<div class="hud">
+<div class="stat"><span class="label">Score</span><span class="value" id="score">0</span></div>
+<div class="stat"><span class="label">Best</span><span class="value" id="best">0</span></div>
+<div class="stat"><span class="label">Top tile</span><span class="value" id="top">2</span></div>
+</div>
+<div class="board2048" id="board" aria-label="2048 board"></div>
+<p class="message" id="msg">Use arrow keys, WASD, or swipe to slide the tiles.</p>
+<div class="controls"><button class="btn" id="restartBtn">↻ New game</button></div>
+<div class="touchpad" aria-label="Direction buttons">
+<button class="up" data-dir="up" aria-label="Slide up">▲</button>
+<button class="left" data-dir="left" aria-label="Slide left">◀</button>
+<button class="right" data-dir="right" aria-label="Slide right">▶</button>
+<button class="down" data-dir="down" aria-label="Slide down">▼</button>
+</div>
+</section>
+<section class="howto">
+<h2>How to play</h2>
+<ul><li>Press <strong>arrow keys / WASD</strong>, swipe, or tap the buttons to slide every tile in that direction.</li><li>When two equal tiles collide they merge into one tile worth double — and you score those points.</li><li>A new 2 or 4 appears after every move. The game ends when the board is full and no merges remain.</li></ul>
+</section>
+<section class="share" aria-label="Share this page">
+<p>Share this game</p>
+<div class="share-btns">
+<a class="share-pinterest" data-share="pinterest" href="https://pinterest.com/pin/create/button/" target="_blank" rel="noopener">📌 Pinterest</a>
+<a class="share-facebook" data-share="facebook" href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener">Facebook</a>
+<a class="share-x" data-share="x" href="https://twitter.com/intent/tweet" target="_blank" rel="noopener">X</a>
+<a class="share-whatsapp" data-share="whatsapp" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</section>
+<section class="related" aria-label="Related games"><h2>🎮 Related games</h2><div class="grid related-grid"><article class="card" data-title="memory match" data-cats="puzzle brain"><a class="thumb" href="memory.html" style="background:linear-gradient(135deg,#6c4cf1,#b06ab3)" aria-label="Play Memory Match"><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><rect x="16" y="22" width="44" height="64" rx="9" fill="#fff" opacity=".8" transform="rotate(-9 38 54)"/><rect x="54" y="22" width="44" height="64" rx="9" fill="#fff" transform="rotate(8 76 54)"/><text x="76" y="68" font-size="34" text-anchor="middle" fill="#6c4cf1">★</text><text x="37" y="66" font-size="30" text-anchor="middle" fill="#b06ab3">?</text></svg></a><div class="card-body"><div class="card-top"><span class="tag">Puzzle · Brain</span><span class="controls-hint">Mouse + touch</span></div><h3><a href="memory.html">Memory Match</a></h3><p>Flip the cards and find all eight matching pairs in as few moves as you can.</p><a class="btn play" href="memory.html">▶ Play now</a></div></article><article class="card" data-title="minesweeper" data-cats="puzzle"><a class="thumb" href="minesweeper.html" style="background:linear-gradient(135deg,#355c7d,#6c9ab0)" aria-label="Play Minesweeper"><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><circle cx="52" cy="64" r="32" fill="#1b1e2b"/><circle cx="41" cy="52" r="8" fill="#fff" opacity=".35"/><rect x="44" y="26" width="16" height="12" rx="3" fill="#8a93a6"/><path d="M60 28 Q76 14 88 22" stroke="#ffd93c" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M88 12 l3 8 8-3-6 6 6 5-9 0-2 8-4-7-8 2 5-6-6-5 9 0z" fill="#ffb703"/></svg></a><div class="card-body"><div class="card-top"><span class="tag">Puzzle</span><span class="controls-hint">Mouse + touch</span></div><h3><a href="minesweeper.html">Minesweeper</a></h3><p>Use the number clues to flag every mine without setting one off.</p><a class="btn play" href="minesweeper.html">▶ Play now</a></div></article><article class="card" data-title="snake" data-cats="arcade"><a class="thumb" href="snake.html" style="background:linear-gradient(135deg,#0f9b6c,#57cc5e)" aria-label="Play Snake"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><path d="M14 66 Q34 40 54 58 T92 34" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round"/><circle cx="94" cy="32" r="10" fill="#fff"/><circle cx="97" cy="29" r="2.4" fill="#0f9b6c"/><circle cx="26" cy="26" r="9" fill="#ff4757"/><path d="M26 17 q3-7 10-7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></a><div class="card-body"><div class="card-top"><span class="tag">Arcade</span><span class="controls-hint">Keyboard + touch</span></div><h3><a href="snake.html">Snake</a></h3><p>Guide the snake, eat the apples, and grow as long as you can without crashing.</p><a class="btn play" href="snake.html">▶ Play now</a></div></article><article class="card" data-title="flappy flight" data-cats="arcade"><a class="thumb" href="flappy.html" style="background:linear-gradient(135deg,#2193b0,#6dd5ed)" aria-label="Play Flappy Flight"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><circle cx="52" cy="56" r="27" fill="#fff"/><ellipse cx="40" cy="62" rx="15" ry="9" fill="#ffd93c" transform="rotate(-24 40 62)"/><circle cx="63" cy="48" r="4" fill="#17647c"/><path d="M77 54 L96 60 L77 68 Z" fill="#ff8c42"/><rect x="96" y="6" width="12" height="42" rx="4" fill="#1d976c"/><rect x="96" y="70" width="12" height="42" rx="4" fill="#1d976c"/></svg></a><div class="card-body"><div class="card-top"><span class="tag">Arcade</span><span class="controls-hint">Tap / space</span></div><h3><a href="flappy.html">Flappy Flight</a></h3><p>Tap to flap through the pipes. One hit and it is over — how far can you fly?</p><a class="btn play" href="flappy.html">▶ Play now</a></div></article></div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="foot-brand"><a class="logo" href="index.html">▶ Play<span>Nest</span><span class="dot">.</span></a><p>Free browser games — no downloads, no sign-up, works on phone and desktop.</p></div><nav aria-label="Categories"><h3>Categories</h3><a href="index.html?cat=arcade">Arcade games</a><a href="index.html?cat=puzzle">Puzzle games</a><a href="index.html?cat=racing">Racing games</a><a href="index.html?cat=shooting">Shooting games</a><a href="index.html?cat=clicker">Clicker games</a><a href="index.html?cat=brain">Brain games</a></nav><nav aria-label="All games"><h3>All games</h3><a href="snake.html">Snake</a><a href="2048.html">2048</a><a href="flappy.html">Flappy Flight</a><a href="idle-clicker.html">Coin Tycoon Clicker</a><a href="runner.html">Dash Runner</a><a href="target-shooter.html">Target Rush</a><a href="lane-racer.html">Lane Racer</a><a href="memory.html">Memory Match</a><a href="minesweeper.html">Minesweeper</a><a href="quiz.html">Quiz Challenge</a><a href="tic-tac-toe.html">Tic-Tac-Toe</a><a href="reaction.html">Reaction Time Test</a></nav></div><div class="wrap foot-base">© PlayNest · 12 free games · Play instantly in your browser</div></footer>
+<script>
+(function(){
+  var url = encodeURIComponent(window.location.href);
+  var title = encodeURIComponent(document.title);
+  var map = {
+    pinterest: 'https://pinterest.com/pin/create/button/?url=' + url + '&description=' + title,
+    facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + url,
+    x: 'https://twitter.com/intent/tweet?url=' + url + '&text=' + title,
+    whatsapp: 'https://wa.me/?text=' + title + '%20' + url
+  };
+  document.querySelectorAll('[data-share]').forEach(function(a){
+    var key = a.getAttribute('data-share');
+    if (map[key]) a.setAttribute('href', map[key]);
+  });
+})();
+</script>
+<script>
+(function(){
+var board,score,best=0,won=false,over=false;
+var boardEl=document.getElementById('board'),scoreEl=document.getElementById('score'),
+    bestEl=document.getElementById('best'),topEl=document.getElementById('top'),
+    msg=document.getElementById('msg');
+function emptyCells(){
+  var out=[];
+  for(var r=0;r<4;r++)for(var c=0;c<4;c++)if(!board[r][c])out.push([r,c]);
+  return out;
+}
+function addTile(){
+  var e=emptyCells();if(!e.length)return;
+  var p=e[Math.floor(Math.random()*e.length)];
+  board[p[0]][p[1]]=Math.random()<0.9?2:4;
+}
+function setup(){
+  board=[[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]];
+  score=0;won=false;over=false;addTile();addTile();
+  msg.textContent='Use arrow keys, WASD, or swipe to slide the tiles.';
+  render();
+}
+function render(){
+  boardEl.innerHTML='';var top=0;
+  board.forEach(function(row){row.forEach(function(v){
+    top=Math.max(top,v);
+    var d=document.createElement('div');
+    d.className='tile'+(v?(v<=2048?' v'+v:' big'):'');
+    d.textContent=v||'';
+    boardEl.appendChild(d);
+  });});
+  if(score>best)best=score;
+  scoreEl.textContent=score;bestEl.textContent=best;topEl.textContent=top;
+}
+function slideRow(row){
+  var vals=row.filter(function(v){return v;}),out=[],gained=0;
+  for(var i=0;i<vals.length;i++){
+    if(vals[i]===vals[i+1]){out.push(vals[i]*2);gained+=vals[i]*2;i++;}
+    else out.push(vals[i]);
+  }
+  while(out.length<4)out.push(0);
+  return{row:out,gained:gained};
+}
+function rotate(b){
+  return b[0].map(function(_,c){return b.map(function(row){return row[c];}).reverse();});
+}
+function move(dir){
+  if(over)return;
+  var turns={left:0,down:1,right:2,up:3}[dir];
+  var b=board;
+  for(var t=0;t<turns;t++)b=rotate(b);
+  var moved=false,gained=0;
+  b=b.map(function(row){
+    var r=slideRow(row);gained+=r.gained;
+    if(r.row.join(',')!==row.join(','))moved=true;
+    return r.row;
+  });
+  for(var t2=0;t2<(4-turns)%4;t2++)b=rotate(b);
+  if(!moved)return;
+  board=b;score+=gained;addTile();render();
+  var top=Math.max.apply(null,board.flat());
+  if(top>=2048&&!won){won=true;msg.textContent='🏆 You made 2048! Keep going for an even bigger tile.';}
+  if(!canMove()){
+    over=true;
+    msg.textContent='💥 Game over! Final score: '+score+'. Press New game to retry.';
+  }
+}
+function canMove(){
+  if(emptyCells().length)return true;
+  for(var r=0;r<4;r++)for(var c=0;c<4;c++){
+    if(c<3&&board[r][c]===board[r][c+1])return true;
+    if(r<3&&board[r][c]===board[r+1][c])return true;
+  }
+  return false;
+}
+document.getElementById('restartBtn').addEventListener('click',setup);
+document.addEventListener('keydown',function(e){
+  var map={arrowup:'up',w:'up',arrowdown:'down',s:'down',arrowleft:'left',a:'left',arrowright:'right',d:'right'};
+  var d=map[e.key.toLowerCase()];
+  if(d){e.preventDefault();move(d);}
+});
+document.querySelectorAll('[data-dir]').forEach(function(b){
+  b.addEventListener('click',function(){move(b.getAttribute('data-dir'));});
+});
+var tx=0,ty=0;
+boardEl.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;ty=e.touches[0].clientY;},{passive:true});
+boardEl.addEventListener('touchend',function(e){
+  var dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;
+  if(Math.max(Math.abs(dx),Math.abs(dy))<24)return;
+  move(Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up'));
+},{passive:true});
+setup();
+})();
+</script>
+</body>
+</html>

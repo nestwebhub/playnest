@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lane Racer — Free Traffic Dodging Racing Game | PlayNest</title>
+<meta name="description" content="Play Lane Racer free online: weave through three lanes of traffic at rising speed. Steer with arrow keys, A/D, swipe, or on-screen buttons.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlayNest">
+<meta property="og:title" content="Lane Racer — Free Traffic Dodging Racing Game | PlayNest">
+<meta property="og:description" content="Play Lane Racer free online: weave through three lanes of traffic at rising speed. Steer with arrow keys, A/D, swipe, or on-screen buttons.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Lane Racer — Free Traffic Dodging Racing Game | PlayNest">
+<meta name="twitter:description" content="Play Lane Racer free online: weave through three lanes of traffic at rising speed. Steer with arrow keys, A/D, swipe, or on-screen buttons.">
+<meta name="pinterest-rich-pin" content="true">
+<meta property="pinterest:description" content="Play Lane Racer free online: weave through three lanes of traffic at rising speed. Steer with arrow keys, A/D, swipe, or on-screen buttons.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav"><a class="logo" href="index.html" aria-label="PlayNest home">▶ Play<span>Nest</span><span class="dot">.</span></a><form class="nav-search" action="index.html" method="get" role="search"><input type="search" name="q" placeholder="Search games…" aria-label="Search games"></form><nav class="links" aria-label="Game categories"><a href="index.html">All Games</a><a href="index.html?cat=arcade">Arcade</a><a href="index.html?cat=puzzle">Puzzle</a><a href="index.html?cat=racing">Racing</a><a href="index.html?cat=shooting">Shooting</a><a href="index.html?cat=clicker">Clicker</a><a href="index.html?cat=brain">Brain</a></nav></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Games</a> <span aria-hidden="true">›</span> <a href="index.html?cat=racing">Racing</a> <span aria-hidden="true">›</span> <span aria-current="page">Lane Racer</span></nav>
+<section class="game-head">
+<span class="tag">Racing</span>
+<h1>🏎️ Lane Racer</h1>
+<p>Three lanes, heavy traffic, and a speedometer that only goes up. Thread the gaps and see how far you get before the inevitable scrape.</p>
+</section>
+
+<section class="panel" aria-label="Lane Racer game">
+<div class="hud">
+<div class="stat"><span class="label">Score</span><span class="value" id="score">0</span></div>
+<div class="stat"><span class="label">Best</span><span class="value" id="best">0</span></div>
+<div class="stat"><span class="label">Speed</span><span class="value" id="speed">0</span></div>
+</div>
+<canvas class="game" id="board" width="360" height="520" aria-label="Lane Racer game area"></canvas>
+<p class="message" id="msg">Press Start, then steer with ← →, A/D, swipe, or the buttons below.</p>
+<div class="steer"><button id="leftBtn" aria-label="Move left">◀</button><button id="rightBtn" aria-label="Move right">▶</button></div>
+<div class="controls"><button class="btn" id="startBtn">▶ Start game</button><button class="btn secondary" id="restartBtn">↻ Restart</button></div>
+</section>
+<section class="howto">
+<h2>How to play</h2>
+<ul><li>Steer with <strong>←</strong> <strong>→</strong> or <strong>A/D</strong>. On a phone, swipe or tap the left/right side of the road, or use the buttons.</li><li>Overtaking a car scores <strong>bonus points</strong>.</li><li>Your speed climbs the longer you survive — one crash ends the run.</li></ul>
+</section>
+<section class="share" aria-label="Share this page">
+<p>Share this game</p>
+<div class="share-btns">
+<a class="share-pinterest" data-share="pinterest" href="https://pinterest.com/pin/create/button/" target="_blank" rel="noopener">📌 Pinterest</a>
+<a class="share-facebook" data-share="facebook" href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener">Facebook</a>
+<a class="share-x" data-share="x" href="https://twitter.com/intent/tweet" target="_blank" rel="noopener">X</a>
+<a class="share-whatsapp" data-share="whatsapp" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</section>
+<section class="related" aria-label="Related games"><h2>🎮 Related games</h2><div class="grid related-grid"><article class="card" data-title="snake" data-cats="arcade"><a class="thumb" href="snake.html" style="background:linear-gradient(135deg,#0f9b6c,#57cc5e)" aria-label="Play Snake"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><path d="M14 66 Q34 40 54 58 T92 34" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round"/><circle cx="94" cy="32" r="10" fill="#fff"/><circle cx="97" cy="29" r="2.4" fill="#0f9b6c"/><circle cx="26" cy="26" r="9" fill="#ff4757"/><path d="M26 17 q3-7 10-7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></a><div class="card-body"><div class="card-top"><span class="tag">Arcade</span><span class="controls-hint">Keyboard + touch</span></div><h3><a href="snake.html">Snake</a></h3><p>Guide the snake, eat the apples, and grow as long as you can without crashing.</p><a class="btn play" href="snake.html">▶ Play now</a></div></article><article class="card" data-title="2048" data-cats="puzzle"><a class="thumb" href="2048.html" style="background:linear-gradient(135deg,#f2994a,#f2c94c)" aria-label="Play 2048"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><g font-family="Arial,sans-serif" font-weight="900" font-size="17" text-anchor="middle"><rect x="16" y="16" width="38" height="38" rx="8" fill="#fff" opacity=".95"/><text x="35" y="41" fill="#e07b2a">2</text><rect x="60" y="16" width="38" height="38" rx="8" fill="#fff" opacity=".75"/><text x="79" y="41" fill="#e07b2a">0</text><rect x="16" y="60" width="38" height="38" rx="8" fill="#fff" opacity=".75"/><text x="35" y="85" fill="#e07b2a">4</text><rect x="60" y="60" width="38" height="38" rx="8" fill="#fff"/><text x="79" y="85" fill="#e07b2a">8</text></g></svg></a><div class="card-body"><div class="card-top"><span class="tag">Puzzle</span><span class="controls-hint">Arrows + swipe</span></div><h3><a href="2048.html">2048</a></h3><p>Slide the tiles, merge matching numbers, and chase the legendary 2048 tile.</p><a class="btn play" href="2048.html">▶ Play now</a></div></article><article class="card" data-title="flappy flight" data-cats="arcade"><a class="thumb" href="flappy.html" style="background:linear-gradient(135deg,#2193b0,#6dd5ed)" aria-label="Play Flappy Flight"><span class="card-badge popular">Popular</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><circle cx="52" cy="56" r="27" fill="#fff"/><ellipse cx="40" cy="62" rx="15" ry="9" fill="#ffd93c" transform="rotate(-24 40 62)"/><circle cx="63" cy="48" r="4" fill="#17647c"/><path d="M77 54 L96 60 L77 68 Z" fill="#ff8c42"/><rect x="96" y="6" width="12" height="42" rx="4" fill="#1d976c"/><rect x="96" y="70" width="12" height="42" rx="4" fill="#1d976c"/></svg></a><div class="card-body"><div class="card-top"><span class="tag">Arcade</span><span class="controls-hint">Tap / space</span></div><h3><a href="flappy.html">Flappy Flight</a></h3><p>Tap to flap through the pipes. One hit and it is over — how far can you fly?</p><a class="btn play" href="flappy.html">▶ Play now</a></div></article><article class="card" data-title="coin tycoon clicker" data-cats="clicker"><a class="thumb" href="idle-clicker.html" style="background:linear-gradient(135deg,#f7971e,#ffd200)" aria-label="Play Coin Tycoon Clicker"><span class="card-badge new">New</span><svg viewBox="0 0 114 114" width="92" height="92" aria-hidden="true" focusable="false"><circle cx="57" cy="57" r="38" fill="#fff3b0" stroke="#fff" stroke-width="5"/><circle cx="57" cy="57" r="29" fill="none" stroke="#f0a202" stroke-width="3" stroke-dasharray="5 5"/><text x="57" y="72" font-family="Arial,sans-serif" font-size="40" font-weight="900" fill="#d98a00" text-anchor="middle">$</text><circle cx="18" cy="24" r="4" fill="#fff"/><circle cx="98" cy="88" r="5" fill="#fff"/><circle cx="100" cy="20" r="3" fill="#fff"/></svg></a><div class="card-body"><div class="card-top"><span class="tag">Clicker</span><span class="controls-hint">Mouse + touch</span></div><h3><a href="idle-clicker.html">Coin Tycoon Clicker</a></h3><p>Click the giant coin, buy auto-earners, and watch your fortune snowball.</p><a class="btn play" href="idle-clicker.html">▶ Play now</a></div></article></div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="foot-brand"><a class="logo" href="index.html">▶ Play<span>Nest</span><span class="dot">.</span></a><p>Free browser games — no downloads, no sign-up, works on phone and desktop.</p></div><nav aria-label="Categories"><h3>Categories</h3><a href="index.html?cat=arcade">Arcade games</a><a href="index.html?cat=puzzle">Puzzle games</a><a href="index.html?cat=racing">Racing games</a><a href="index.html?cat=shooting">Shooting games</a><a href="index.html?cat=clicker">Clicker games</a><a href="index.html?cat=brain">Brain games</a></nav><nav aria-label="All games"><h3>All games</h3><a href="snake.html">Snake</a><a href="2048.html">2048</a><a href="flappy.html">Flappy Flight</a><a href="idle-clicker.html">Coin Tycoon Clicker</a><a href="runner.html">Dash Runner</a><a href="target-shooter.html">Target Rush</a><a href="lane-racer.html">Lane Racer</a><a href="memory.html">Memory Match</a><a href="minesweeper.html">Minesweeper</a><a href="quiz.html">Quiz Challenge</a><a href="tic-tac-toe.html">Tic-Tac-Toe</a><a href="reaction.html">Reaction Time Test</a></nav></div><div class="wrap foot-base">© PlayNest · 12 free games · Play instantly in your browser</div></footer>
+<script>
+(function(){
+  var url = encodeURIComponent(window.location.href);
+  var title = encodeURIComponent(document.title);
+  var map = {
+    pinterest: 'https://pinterest.com/pin/create/button/?url=' + url + '&description=' + title,
+    facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + url,
+    x: 'https://twitter.com/intent/tweet?url=' + url + '&text=' + title,
+    whatsapp: 'https://wa.me/?text=' + title + '%20' + url
+  };
+  document.querySelectorAll('[data-share]').forEach(function(a){
+    var key = a.getAttribute('data-share');
+    if (map[key]) a.setAttribute('href', map[key]);
+  });
+})();
+</script>
+<script>
+(function(){
+var canvas=document.getElementById('board'),ctx=canvas.getContext('2d');
+var W=canvas.width,H=canvas.height,LANES=[60,180,300],CAR_W=48,CAR_H=80;
+var scoreEl=document.getElementById('score'),bestEl=document.getElementById('best'),
+    speedEl=document.getElementById('speed'),msg=document.getElementById('msg');
+var best=0;try{best=parseInt(localStorage.getItem('playnest-racer-best')||'0',10)||0;}catch(e){}
+bestEl.textContent=best;
+var COLORS=['#ff6b9d','#4cc9f0','#ffd93c','#2ee6a8','#b388ff','#ff8c42'];
+var state='ready',score=0,speed=4,offset=0,traffic=[],spawnIn=40,raf=null;
+var player={lane:1,x:LANES[1],y:H-118};
+function reset(){score=0;speed=4;offset=0;traffic=[];spawnIn=45;player.lane=1;player.x=LANES[1];updateHud();}
+function updateHud(){scoreEl.textContent=Math.floor(score);speedEl.textContent=Math.round(speed*14)+' km/h';}
+function steer(dir){
+  if(state!=='running')return;
+  player.lane=Math.max(0,Math.min(2,player.lane+dir));
+}
+function start(){reset();state='running';msg.textContent='Dodge the traffic! Speed keeps climbing…';
+  if(!raf)raf=requestAnimationFrame(loop);}
+function gameOver(){
+  state='over';
+  if(Math.floor(score)>best){best=Math.floor(score);bestEl.textContent=best;
+    try{localStorage.setItem('playnest-racer-best',String(best));}catch(e){}}
+  msg.textContent='💥 Crash! Score '+Math.floor(score)+' — press Start to race again.';
+  draw();
+}
+function spawn(){
+  var lane=Math.floor(Math.random()*3);
+  for(var i=0;i<traffic.length;i++){
+    if(traffic[i].lane===lane&&traffic[i].y<150)return;
+  }
+  traffic.push({lane:lane,x:LANES[lane],y:-CAR_H-10,
+    color:COLORS[Math.floor(Math.random()*COLORS.length)],passed:false});
+}
+function step(){
+  score+=speed*0.14;speed=4+score/420;offset=(offset+speed*2.2)%64;
+  if(--spawnIn<=0){spawn();spawnIn=Math.max(26,(58+Math.random()*36)*(4.6/speed));}
+  player.x+=(LANES[player.lane]-player.x)*0.22;
+  for(var i=traffic.length-1;i>=0;i--){
+    var t=traffic[i];t.y+=speed*1.65;
+    if(!t.passed&&t.y>player.y+CAR_H){t.passed=true;score+=25;}
+    if(t.y>H+CAR_H){traffic.splice(i,1);continue;}
+    if(Math.abs(t.x-player.x)<CAR_W-12&&Math.abs(t.y-player.y)<CAR_H-14){gameOver();return;}
+  }
+  updateHud();
+}
+function rr(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);
+  ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function drawCar(x,y,color,hero){
+  ctx.fillStyle='#0c0d18';
+  [[-CAR_W/2-3,-26],[CAR_W/2-5,-26],[-CAR_W/2-3,14],[CAR_W/2-5,14]].forEach(function(p){
+    rr(x+p[0],y+p[1],9,20,3);ctx.fill();});
+  ctx.fillStyle=color;rr(x-CAR_W/2,y-CAR_H/2,CAR_W,CAR_H,13);ctx.fill();
+  ctx.fillStyle='rgba(16,20,46,.88)';rr(x-17,y-24,34,20,6);ctx.fill();
+  rr(x-17,y+8,34,14,6);ctx.fill();
+  ctx.fillStyle=hero?'#fff7ae':'#ff5a5a';
+  ctx.beginPath();ctx.arc(x-14,y-CAR_H/2+7,4.5,0,Math.PI*2);ctx.arc(x+14,y-CAR_H/2+7,4.5,0,Math.PI*2);ctx.fill();
+  if(hero){ctx.fillStyle='rgba(255,255,255,.85)';ctx.fillRect(x-3,y-CAR_H/2+4,6,CAR_H-8);}
+}
+function draw(){
+  ctx.fillStyle='#23263d';ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#171a30';ctx.fillRect(0,0,14,H);ctx.fillRect(W-14,0,14,H);
+  ctx.fillStyle='#ff4757';
+  for(var y=-64;y<H;y+=32){if(((y+offset)/32)%2<1){ctx.fillRect(0,y+offset,14,16);ctx.fillRect(W-14,y+offset,14,16);}}
+  ctx.fillStyle='rgba(255,255,255,.75)';
+  [120,240].forEach(function(x){for(var yy=-64;yy<H;yy+=64)ctx.fillRect(x-3,yy+offset,6,34);});
+  traffic.forEach(function(t){drawCar(t.x,t.y,t.color,false);});
+  drawCar(player.x,player.y,'#ffcf3f',true);
+  if(state!=='running'){
+    ctx.fillStyle='rgba(10,11,24,.58)';ctx.fillRect(0,0,W,H);
+    ctx.fillStyle='#fff';ctx.font='900 30px system-ui,sans-serif';ctx.textAlign='center';
+    ctx.fillText(state==='over'?'Crashed!':'Lane Racer',W/2,H/2-8);
+    ctx.font='600 16px system-ui,sans-serif';ctx.fillStyle='#c9bcff';
+    ctx.fillText(state==='over'?'Press Start to race again':'Press Start, steer with ← →',W/2,H/2+24);
+  }
+}
+function loop(){raf=null;if(state==='running'){step();if(state==='running'){draw();raf=requestAnimationFrame(loop);}}}
+document.getElementById('startBtn').addEventListener('click',start);
+document.getElementById('restartBtn').addEventListener('click',start);
+document.getElementById('leftBtn').addEventListener('click',function(){steer(-1);});
+document.getElementById('rightBtn').addEventListener('click',function(){steer(1);});
+document.addEventListener('keydown',function(e){
+  if(e.code==='ArrowLeft'||e.code==='KeyA'){e.preventDefault();steer(-1);}
+  else if(e.code==='ArrowRight'||e.code==='KeyD'){e.preventDefault();steer(1);}
+  else if(e.code==='Space'&&state!=='running'){e.preventDefault();start();}
+});
+var touchX=null;
+canvas.addEventListener('pointerdown',function(e){touchX=e.clientX;});
+canvas.addEventListener('pointerup',function(e){
+  if(touchX===null)return;
+  var dx=e.clientX-touchX,rect=canvas.getBoundingClientRect();
+  if(Math.abs(dx)>24)steer(dx>0?1:-1);
+  else steer((e.clientX-rect.left)<rect.width/2?-1:1);
+  touchX=null;
+});
+reset();draw();
+})();
+</script>
+</body>
+</html>
